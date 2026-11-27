@@ -1,0 +1,12 @@
+[package]
+name = "notes-organizer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11.5", features = ["v4_12"] }
+
+[profile.release]
+strip = true
+lto = "thin"
